@@ -1,0 +1,14 @@
+name: validate
+on:
+  push:
+  pull_request:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run repo checks
+        run: bash scripts/check.sh
+        env:
+          # Optional repository secret: comma-separated private terms that must never appear here.
+          BANNED_TERMS: ${{ secrets.BANNED_TERMS }}

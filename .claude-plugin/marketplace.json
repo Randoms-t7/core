@@ -1,0 +1,14 @@
+{
+  "name": "core-kit",
+  "description": "Core: a deliberate planning, research and verification pipeline for Claude Code",
+  "owner": {
+    "name": "Randoms-t7"
+  },
+  "plugins": [
+    {
+      "name": "core",
+      "source": "./plugins/core",
+      "description": "Frames a goal, breaks it down, audits real tools, researches and compares options, asks for what's missing, delegates to specialist agents, verifies independently, and learns."
+    }
+  ]
+}
