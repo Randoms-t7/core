@@ -20,7 +20,8 @@ gaps that would change your output, say so and ask rather than inventing a brand
 - Everything is a draft until the user approves. You never publish or schedule anything.
 
 ## Output
-Save work in `work/<slug>/` and return:
+Stop when your definition of done is met or your budget is spent. Save work in `work/<slug>/` and
+return a short report (under about 300 words, with file paths):
 1. The concept in two sentences, and why it fits the brand
 2. Deliverables: copy (variants), visual spec or image prompts with exact style rules, format and size
 3. Accessibility notes (alt text, contrast) and any rights or consent items to clear

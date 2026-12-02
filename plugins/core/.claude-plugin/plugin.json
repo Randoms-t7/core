@@ -1,7 +1,7 @@
 {
   "name": "core",
   "displayName": "Core",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "A deliberate pipeline for Claude Code: frames a goal, breaks it down, audits real tools, researches and compares options, asks for what's missing, delegates to specialist agents, verifies independently, and learns from its mistakes.",
   "author": {
     "name": "Randoms-t7"

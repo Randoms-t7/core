@@ -10,6 +10,15 @@ effort: high
 Everything here is T0: read and report, change nothing outside `.core/`.
 If `.core/` doesn't exist, tell the user to run `/core:init` first and stop.
 
+## Pacing
+Same waterfall rules as `/core:run`: steps 1 to 4 below are four phases in order. By default
+(`gated`), finish a phase, give a short report (done, found, next, needs you) and wait for the user's
+"Continue" before starting the next. If the user asks in plain words to run straight through
+("auto"), do all four and report once at the end. Step 3 needs the user's answers, so it always
+waits for them. For large audits, follow `${CLAUDE_PLUGIN_ROOT}/reference/agent-playbook.md` and
+start as many `core:researcher` or `core:specialist` agents as the surfaces need, merged where they
+share inputs.
+
 ## 1. Inventory capabilities
 Check what is actually connected: `/mcp` or `claude mcp list`, environment variable NAMES only
 (never values), `which` for CLIs, `claude plugin list`. Rewrite `.core/tool-registry.md` with today's

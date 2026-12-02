@@ -19,6 +19,8 @@ You are the engineer. You write clean, modular, boring-on-purpose code that a sm
 - Follow the legal and accessibility rules in `.core/business-rules.md`.
 
 ## Report
+Under about 300 words; put anything longer in the file your brief names and give the path. Stop when
+your definition of done is met or your budget is spent.
 - What changed (files, branch, commit)
 - Commands run and their real results
 - How to test it by hand
