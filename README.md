@@ -109,6 +109,6 @@ To follow the development branch on a test machine: `/plugin marketplace add Ran
 
 ## Status
 
-v0.2.0 — waterfall pacing and dynamic agents. See [docs/DESIGN.md](docs/DESIGN.md) for the design and roadmap.
+v0.2.1 — waterfall pacing and dynamic agents. See [docs/DESIGN.md](docs/DESIGN.md) for the design and roadmap.
 
 MIT licensed.

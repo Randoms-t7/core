@@ -47,8 +47,11 @@ agent plan gives a size class (S, M or L) per agent, not a count.
   reason in the agent plan.
 - **Give every agent a stop condition and a budget:** a definition of done, plus a limit such as
   "at most 8 searches" or "only these 5 files".
-- **Cap the reports.** About 300 words plus file paths. Long material goes into a file under
-  `.core/work/<slug>/`, and the agent returns the path.
+- **Cap the reports.** About 300 words plus file paths. Agents that can write (`core:architect`,
+  `core:creative-director`, `core:specialist`) put long material into a file under
+  `.core/work/<slug>/` and return the path. `core:researcher` and `core:verifier` are read-only and
+  can't write files, so they return their report in the reply and you save it to
+  `.core/work/<slug>/` yourself.
 - **Reuse before respawn.** If the next step needs the same context, continue the same agent with
   SendMessage instead of starting a new one.
 - **Don't research twice.** Check `.core/decisions.md` and earlier `.core/work/*` folders before
@@ -62,7 +65,7 @@ Tasks: 1. … 2. … (merged items go here, numbered)
 Definition of done: <checkable>
 Budget / stop condition: <limit>
 Tier limits: T0/T1 only; branch core/<slug>; no push to main, deploy, publish, send, spend or delete
-Write long output to: .core/work/<slug>/<file>
+Write long output to: .core/work/<slug>/<file>   (writers only; read-only agents reply in full)
 Report: result, evidence, changed, not done, needs from the user (under ~300 words)
 ```
 The verifier's brief is different on purpose: success criteria and where the outputs are, nothing about
@@ -76,6 +79,7 @@ Add one line on what was merged and what was kept separate, and why. The user ca
 the gate.
 
 ## Collecting results
-Read each report and reconcile conflicts between agents. Tick `plan.md`. If an agent returns an Access
+Read each report and reconcile conflicts between agents. Save reports from read-only agents to
+`.core/work/<slug>/`. Tick `plan.md`. If an agent returns an Access
 Request, add it to the plan and keep every unblocked task moving. An agent's "done" is a claim, not
 evidence. The Verification phase is where it gets checked.
